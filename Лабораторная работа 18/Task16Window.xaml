@@ -1,0 +1,82 @@
+﻿<Window x:Class="Лабораторная_работа_18.Task16Window"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Лабораторная_работа_18"
+        mc:Ignorable="d"
+        Title="Task16Window" Height="523" Width="800"
+        WindowStartupLocation="CenterScreen">
+    <StackPanel Margin="20">
+        <TextBlock Text="Анимация цвета кистей (ColorAnimation)" FontSize="15" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,16"/>
+        <TextBlock Text="1. SolidColorBrush: Red → Blue" Margin="0,0,0,4"/>
+        <Rectangle Height="55" RadiusX="8" RadiusY="8" Margin="0,0,0,12">
+            <Rectangle.Fill>
+                <SolidColorBrush x:Name="SolidAnimBrush" Color="Red"/>
+            </Rectangle.Fill>
+            <Rectangle.Triggers>
+                <EventTrigger RoutedEvent="Loaded">
+                    <BeginStoryboard>
+                        <Storyboard RepeatBehavior="Forever" AutoReverse="True">
+                            <ColorAnimation Storyboard.TargetName="SolidAnimBrush" Storyboard.TargetProperty="Color" From="Red" To="Blue" Duration="0:0:2"/>
+                        </Storyboard>
+                    </BeginStoryboard>
+                </EventTrigger>
+            </Rectangle.Triggers>
+        </Rectangle>
+        <TextBlock Text="2. LinearGradientBrush: плавный переход цветов" Margin="0,0,0,4"/>
+        <Rectangle Height="55" RadiusX="8" RadiusY="8" Margin="0,0,0,12">
+            <Rectangle.Fill>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                    <GradientStop x:Name="GStop1" Color="OrangeRed" Offset="0"/>
+                    <GradientStop x:Name="GStop2" Color="Gold"      Offset="1"/>
+                </LinearGradientBrush>
+            </Rectangle.Fill>
+            <Rectangle.Triggers>
+                <EventTrigger RoutedEvent="Loaded">
+                    <BeginStoryboard>
+                        <Storyboard RepeatBehavior="Forever" AutoReverse="True">
+                            <ColorAnimation Storyboard.TargetName="GStop1" Storyboard.TargetProperty="Color" From="OrangeRed" To="MediumPurple" Duration="0:0:3"/>
+                            <ColorAnimation Storyboard.TargetName="GStop2" Storyboard.TargetProperty="Color" From="Gold" To="DeepSkyBlue" Duration="0:0:3"/>
+                        </Storyboard>
+                    </BeginStoryboard>
+                </EventTrigger>
+            </Rectangle.Triggers>
+        </Rectangle>
+        <TextBlock Text="3. RadialGradientBrush: пульсирующий центр" Margin="0,0,0,4"/>
+        <Ellipse Width="120" Height="120" HorizontalAlignment="Center" Margin="0,0,0,12">
+            <Ellipse.Fill>
+                <RadialGradientBrush GradientOrigin="0.5,0.5">
+                    <GradientStop x:Name="RStop1" Color="Yellow" Offset="0"/>
+                    <GradientStop x:Name="RStop2" Color="DarkRed" Offset="1"/>
+                </RadialGradientBrush>
+            </Ellipse.Fill>
+            <Ellipse.Triggers>
+                <EventTrigger RoutedEvent="Loaded">
+                    <BeginStoryboard>
+                        <Storyboard RepeatBehavior="Forever" AutoReverse="True">
+                            <ColorAnimation Storyboard.TargetName="RStop1" Storyboard.TargetProperty="Color" From="Yellow" To="White" Duration="0:0:1"/>
+                            <ColorAnimation Storyboard.TargetName="RStop2" Storyboard.TargetProperty="Color" From="DarkRed" To="DarkOrange" Duration="0:0:1.5"/>
+                        </Storyboard>
+                    </BeginStoryboard>
+                </EventTrigger>
+            </Ellipse.Triggers>
+        </Ellipse>
+        <TextBlock Text="4. Кнопка: нажмите — цвет изменится" Margin="0,0,0,4"/>
+        <Button Height="50" FontSize="14" Content="Нажми меня">
+            <Button.Background>
+                <SolidColorBrush x:Name="BtnBrush" Color="MediumSeaGreen"/>
+            </Button.Background>
+            <Button.Triggers>
+                <EventTrigger RoutedEvent="Button.Click">
+                    <BeginStoryboard>
+                        <Storyboard>
+                            <ColorAnimation Storyboard.TargetName="BtnBrush" Storyboard.TargetProperty="Color" From="MediumSeaGreen" To="Crimson" Duration="0:0:0.5" AutoReverse="True"/>
+                        </Storyboard>
+                    </BeginStoryboard>
+                </EventTrigger>
+            </Button.Triggers>
+        </Button>
+    </StackPanel>
+</Window>
+

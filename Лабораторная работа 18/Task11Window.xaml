@@ -1,0 +1,15 @@
+﻿<Window x:Class="Лабораторная_работа_18.Task11Window"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Лабораторная_работа_18"
+        mc:Ignorable="d"
+        Title="Task11Window" Height="158" Width="331">
+    <TextBlock FontWeight="ExtraBold" Height="150">
+        <TextBlock.Background>
+            <ImageBrush Opacity="0.3" ImageSource="D:\бэк\Лаб. работы МДК 01.01 Назаров ИС24\Лабораторная работа 10\dream\1.jpg"/>
+        </TextBlock.Background>
+        Кисть ImageBrush
+    </TextBlock>
+</Window>

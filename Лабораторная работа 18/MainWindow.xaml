@@ -1,0 +1,31 @@
+﻿<Window x:Class="Лабораторная_работа_18.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Лабораторная_работа_18"
+        mc:Ignorable="d"
+        Title="Главное меню" Height="920" Width="372"
+WindowStartupLocation="CenterScreen">
+    <StackPanel VerticalAlignment="Center" Margin="20">
+        <TextBox Text="Примеры:" FontSize="18" FontFamily="Arial Rounded MT Bold"></TextBox>
+        <Button Content="Пример 1: ScrollViewer" Margin="0,10,0,5" Padding="10" Click="Task1_Click"/>
+        <Button Content="Пример 2: Border" Margin="0,5" Padding="10" Click="Task2_Click"/>
+        <Button Content="Пример 3: GroupBox" Margin="0,5" Padding="10" Click="Task3_Click"/>
+        <Button Content="Пример 4: Expander" Margin="0,5" Padding="10" Click="Task4_Click"/>
+        <Button Content="Пример 5: TabItem" Margin="0,5" Padding="10" Click="Task5_Click"/>
+        <Button Content="Пример 6: Кисти" Margin="0,5" Padding="10" Click="Task6_Click"/>
+        <Button Content="Пример 7: Кисть RadialGradientBrush" Margin="0,5" Padding="10" Click="Task7_Click"/>
+        <Button Content="Пример 8: Кисть RadialGradientBrush 2" Margin="0,5" Padding="10" Click="Task8_Click"/>
+        <Button Content="Пример 9: Кисть LinearGradientBrush" Margin="0,5" Padding="10" Click="Task9_Click"/>
+        <Button Content="Пример 10: Кисть LinearGradientBrush 2" Margin="0,5" Padding="10" Click="Task10_Click"/>
+        <Button Content="Пример 11: Кисть ImageBrush" Margin="0,5" Padding="10" Click="Task11_Click"/>
+        <Button Content="Пример 12: Кисть VisualBrush" Margin="0,5" Padding="10" Click="Task12_Click"/>
+        <Button Content="Пример 13: Кисть VisualBrush 2" Margin="0,5" Padding="10" Click="Task13_Click"/>
+        <Separator></Separator>
+        <TextBox Text="Задания:" FontSize="18" FontFamily="Arial Rounded MT Bold"></TextBox>
+        <Button Content="Задание 1: Кисть VisualBrush 2" Margin="0,10,0,5" Padding="10" Click="Task14_Click"/>
+        <Button Content="Задание 2: Кисть VisualBrush 2" Margin="0,5" Padding="10" Click="Task15_Click"/>
+        <Button Content="Задание 3: Кисть VisualBrush 2" Margin="0,5" Padding="10" Click="Task16_Click"/>
+    </StackPanel>
+</Window>
